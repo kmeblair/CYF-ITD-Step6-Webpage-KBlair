@@ -1,7 +1,7 @@
 html {
   height: 100%;
   width: 100%;
-  background: url(https://cdn.sanity.io/images/e4vlsgz7/wallpaper-production/1cc207f094bd92799632368bd6bf4d29a322986e-3000x2250.jpg);
+  background: src="images/background.jpg";
   background-size: contain;
   background-position: center;
 }
